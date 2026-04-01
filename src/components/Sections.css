@@ -1,0 +1,182 @@
+/* ========================================
+   SECTIONS GENERAL
+   ======================================== */
+.section__header {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto var(--spacing-4xl);
+}
+
+.section__title {
+    font-size: clamp(var(--fs-2xl), 4vw, var(--fs-4xl));
+    margin-bottom: var(--spacing-md);
+}
+
+.section__subtitle {
+    font-size: var(--fs-lg);
+    color: var(--color-gray);
+}
+
+/* ========================================
+   PROBLEMS SECTION
+   ======================================== */
+.problems__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* Fixed 3 columns as per design */
+    gap: var(--spacing-lg);
+}
+
+.problem-card {
+    display: flex;
+    align-items: flex-start;
+    /* Align top */
+    gap: var(--spacing-md);
+    padding: var(--spacing-lg);
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    border: none;
+    /* Remove border for cleaner look */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    /* Softer shadow */
+    transition: all var(--transition-base);
+}
+
+.problem-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-primary-light);
+}
+
+.problem-card__icon {
+    font-size: var(--fs-2xl);
+    flex-shrink: 0;
+    background: #FFEDD5;
+    /* Light orange background from image */
+    color: #F97316;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+}
+
+.problem-card__content h3 {
+    font-size: var(--fs-base);
+    font-weight: 700;
+    margin-bottom: var(--spacing-xs);
+    color: var(--color-dark);
+}
+
+.problem-card__content p {
+    font-size: var(--fs-xs);
+    color: var(--color-gray);
+    line-height: 1.5;
+}
+
+/* ========================================
+   SOLUTIONS SECTION
+   ======================================== */
+.solutions__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.solution-card {
+    padding: var(--spacing-xl);
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-gray-light);
+    border-top: 4px solid #2563EB;
+    /* Blue border only at the top */
+    transition: all var(--transition-base);
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    /* Uniform height */
+}
+
+/* Removed the left border effect to match image style better - keeping it clean */
+.solution-card::before {
+    display: none;
+}
+
+.solution-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+}
+
+.solution-card:hover::before {
+    opacity: 1;
+}
+
+.solution-card__icon {
+    font-size: var(--fs-2xl);
+    margin-bottom: var(--spacing-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    background: var(--color-primary);
+    /* Dark blue background */
+    color: var(--color-white);
+    border-radius: var(--radius-md);
+}
+
+.solution-card__title {
+    margin-bottom: var(--spacing-sm);
+}
+
+.solution-card__desc {
+    color: var(--color-gray);
+    margin-bottom: var(--spacing-lg);
+    font-size: var(--fs-sm);
+}
+
+.solution-card__features {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.solution-card__features li {
+    font-size: var(--fs-xs);
+    font-weight: 600;
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.solution-card__features li::before {
+    content: '✓';
+    color: #F97316;
+    /* Orange checkmark */
+    font-weight: 900;
+}
+
+@media (max-width: 992px) {
+    .problems__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    @media (max-width: 992px) {
+
+        .problems__grid,
+        .solutions__grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 576px) {
+
+        .problems__grid,
+        .solutions__grid {
+            grid-template-columns: 1fr;
+        }
+    }

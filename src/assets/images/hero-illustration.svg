@@ -1,0 +1,80 @@
+<svg viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Elements -->
+  <defs>
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D2B52"/>
+      <stop offset="100%" style="stop-color:#1474E0"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF7A00"/>
+      <stop offset="100%" style="stop-color:#FFC947"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Dashboard/Screen -->
+  <rect x="80" y="60" width="440" height="280" rx="16" fill="white" filter="drop-shadow(0 20px 40px rgba(0,0,0,0.15))"/>
+  
+  <!-- Screen Header -->
+  <rect x="80" y="60" width="440" height="40" rx="16" fill="url(#primaryGrad)"/>
+  <rect x="80" y="84" width="440" height="16" fill="url(#primaryGrad)"/>
+  <circle cx="105" cy="80" r="6" fill="#EF4444"/>
+  <circle cx="125" cy="80" r="6" fill="#F59E0B"/>
+  <circle cx="145" cy="80" r="6" fill="#10B981"/>
+  
+  <!-- Chart Area -->
+  <rect x="100" y="120" width="200" height="100" rx="8" fill="#F5F5F5"/>
+  
+  <!-- Chart Bars -->
+  <rect x="120" y="180" width="24" height="30" rx="4" fill="#1474E0"/>
+  <rect x="154" y="160" width="24" height="50" rx="4" fill="#1474E0"/>
+  <rect x="188" y="140" width="24" height="70" rx="4" fill="url(#accentGrad)"/>
+  <rect x="222" y="130" width="24" height="80" rx="4" fill="url(#accentGrad)"/>
+  <rect x="256" y="120" width="24" height="90" rx="4" fill="url(#accentGrad)"/>
+  
+  <!-- Stats Cards -->
+  <rect x="320" y="120" width="180" height="45" rx="8" fill="#F5F5F5"/>
+  <circle cx="345" cy="142" r="12" fill="#10B981"/>
+  <text x="365" y="138" fill="#1E1E1E" font-family="Inter" font-size="10" font-weight="600">ROI</text>
+  <text x="365" y="152" fill="#FF7A00" font-family="Inter" font-size="14" font-weight="700">+971%</text>
+  
+  <rect x="320" y="175" width="180" height="45" rx="8" fill="#F5F5F5"/>
+  <circle cx="345" cy="197" r="12" fill="#1474E0"/>
+  <text x="365" y="193" fill="#1E1E1E" font-family="Inter" font-size="10" font-weight="600">Leads</text>
+  <text x="365" y="207" fill="#FF7A00" font-family="Inter" font-size="14" font-weight="700">+300%</text>
+  
+  <!-- Bottom Row -->
+  <rect x="100" y="240" width="400" height="80" rx="8" fill="#F5F5F5"/>
+  
+  <!-- ATLAS Letters -->
+  <text x="130" y="290" fill="url(#accentGrad)" font-family="Outfit" font-size="28" font-weight="800">A</text>
+  <text x="175" y="290" fill="url(#accentGrad)" font-family="Outfit" font-size="28" font-weight="800">T</text>
+  <text x="220" y="290" fill="url(#accentGrad)" font-family="Outfit" font-size="28" font-weight="800">L</text>
+  <text x="265" y="290" fill="url(#accentGrad)" font-family="Outfit" font-size="28" font-weight="800">A</text>
+  <text x="310" y="290" fill="url(#accentGrad)" font-family="Outfit" font-size="28" font-weight="800">S</text>
+  
+  <text x="360" y="285" fill="#6B7280" font-family="Inter" font-size="12">Metodologia</text>
+  <text x="360" y="300" fill="#1E1E1E" font-family="Inter" font-size="10">Comprovada</text>
+  
+  <!-- Floating Elements -->
+  <circle cx="50" cy="150" r="30" fill="url(#primaryGrad)" opacity="0.1"/>
+  <circle cx="550" cy="200" r="40" fill="url(#accentGrad)" opacity="0.15"/>
+  <circle cx="520" cy="80" r="20" fill="#1474E0" opacity="0.2"/>
+  
+  <!-- Arrow Up -->
+  <g transform="translate(530, 350)">
+    <circle r="35" fill="url(#accentGrad)" filter="drop-shadow(0 4px 12px rgba(255,122,0,0.4))"/>
+    <path d="M0 10 L0 -10 M-8 -2 L0 -10 L8 -2" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  
+  <!-- Growth Line -->
+  <path d="M100 400 Q200 380 300 350 Q400 320 500 280" stroke="url(#accentGrad)" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="8 4"/>
+  
+  <!-- Dots on line -->
+  <circle cx="200" cy="380" r="6" fill="#FF7A00"/>
+  <circle cx="300" cy="350" r="6" fill="#FF7A00"/>
+  <circle cx="400" cy="320" r="6" fill="#FF7A00"/>
+  
+  <!-- Bottom Text - CORES MAIS CLARAS E VISÍVEIS -->
+  <text x="300" y="450" text-anchor="middle" fill="#FFFFFF" font-family="Outfit" font-size="24" font-weight="700">Crescimento Digital</text>
+  <text x="300" y="475" text-anchor="middle" fill="#E0E7FF" font-family="Inter" font-size="14">Resultados mensuráveis e escaláveis</text>
+</svg>

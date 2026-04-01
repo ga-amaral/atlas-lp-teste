@@ -1,0 +1,115 @@
+/* ========================================
+   HEADER
+   ======================================== */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: var(--z-sticky);
+    padding: var(--spacing-md) 0;
+    transition: all var(--transition-base);
+}
+
+.header.scrolled {
+    background: rgba(13, 43, 82, 0.95);
+    backdrop-filter: blur(10px);
+    padding: var(--spacing-sm) 0;
+    box-shadow: var(--shadow-md);
+}
+
+.header__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__logo {
+    color: var(--color-white);
+    display: flex;
+    align-items: center;
+}
+
+.header__logo-svg {
+    height: 32px;
+}
+
+.header__nav-list {
+    display: flex;
+    gap: var(--spacing-xl);
+}
+
+.header__nav-link {
+    color: var(--color-white);
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+.header__nav-link:hover,
+.header__nav-link.active {
+    opacity: 1;
+    color: var(--color-accent);
+}
+
+.header__toggle {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    z-index: var(--z-modal);
+}
+
+.header__toggle-bar {
+    width: 24px;
+    height: 2px;
+    background: var(--color-white);
+    transition: all var(--transition-base);
+}
+
+/* Menu Mobile */
+@media (max-width: 992px) {
+    .header__nav {
+        position: fixed;
+        inset: 0;
+        background: var(--color-primary);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transform: translateX(100%);
+        transition: transform var(--transition-base);
+    }
+
+    .header__nav.open {
+        transform: translateX(0);
+    }
+
+    .header__nav-list {
+        flex-direction: column;
+        align-items: center;
+        gap: var(--spacing-2xl);
+    }
+
+    .header__nav-link {
+        font-size: var(--fs-xl);
+    }
+
+    .header__toggle {
+        display: flex;
+    }
+
+    .header__cta {
+        display: none;
+    }
+
+    /* Animação Toggle */
+    .header__toggle.active .header__toggle-bar:nth-child(1) {
+        transform: translateY(6px) rotate(45deg);
+    }
+
+    .header__toggle.active .header__toggle-bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .header__toggle.active .header__toggle-bar:nth-child(3) {
+        transform: translateY(-6px) rotate(-45deg);
+    }
+}

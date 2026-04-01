@@ -1,0 +1,282 @@
+/* ========================================
+   CASES SECTION
+   ======================================== */
+.cases__stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-xl);
+    margin-bottom: var(--spacing-4xl);
+}
+
+.stat-card {
+    background: var(--color-white);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+}
+
+.stat-card__value {
+    display: block;
+    font-size: var(--fs-3xl);
+    font-weight: 700;
+    color: var(--color-primary-light);
+    font-family: var(--font-heading);
+}
+
+.stat-card__label {
+    font-size: var(--fs-sm);
+    color: var(--color-gray);
+}
+
+.testimonials__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-xl);
+}
+
+.testimonial-card {
+    background: var(--color-white);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.testimonial-card__text {
+    font-style: italic;
+    color: var(--color-gray-dark);
+    margin-bottom: var(--spacing-lg);
+    position: relative;
+}
+
+.testimonial-card__text::before {
+    content: '"';
+    font-size: 4rem;
+    position: absolute;
+    top: -20px;
+    left: -10px;
+    opacity: 0.1;
+    color: var(--color-primary);
+}
+
+.testimonial-card__author {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.testimonial-card__avatar {
+    width: 48px;
+    height: 48px;
+    background: var(--color-primary-light);
+    color: var(--color-white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.testimonial-card__info h4 {
+    font-size: var(--fs-base);
+}
+
+.testimonial-card__info p {
+    font-size: var(--fs-xs);
+    color: var(--color-gray);
+}
+
+/* ========================================
+   PRICING SECTION
+   ======================================== */
+.pricing__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-xl);
+}
+
+.pricing-card {
+    background: var(--color-white);
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--color-gray-light);
+    text-align: center;
+    position: relative;
+    transition: all var(--transition-base);
+}
+
+.pricing-card.featured {
+    border-color: var(--color-primary-light);
+    box-shadow: var(--shadow-xl);
+    transform: scale(1.05);
+    z-index: 1;
+}
+
+.pricing-card__badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--color-primary-light);
+    color: var(--color-white);
+    padding: 2px 12px;
+    border-radius: var(--radius-full);
+    font-size: var(--fs-xs);
+    font-weight: 700;
+}
+
+.pricing-card__name {
+    margin-bottom: var(--spacing-sm);
+}
+
+.pricing-card__desc {
+    color: var(--color-gray);
+    font-size: var(--fs-sm);
+    margin-bottom: var(--spacing-lg);
+}
+
+.pricing-card__price {
+    font-size: var(--fs-3xl);
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-xl);
+}
+
+.pricing-card__price span {
+    font-size: var(--fs-sm);
+    font-weight: 400;
+    color: var(--color-gray);
+}
+
+.pricing-card__features {
+    text-align: left;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.pricing-card__features li {
+    font-size: var(--fs-sm);
+    margin-bottom: var(--spacing-sm);
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.pricing-card__features li::before {
+    content: '✓';
+    color: #10B981;
+    font-weight: 700;
+}
+
+.pricing-card__cta {
+    width: 100%;
+}
+
+/* ========================================
+   FAQ SECTION
+   ======================================== */
+.faq__list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background: var(--color-white);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-md);
+    overflow: hidden;
+    border: 1px solid var(--color-gray-light);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.faq__list.visible .faq-item {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Stagger effect for items */
+.faq-item:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.faq-item:nth-child(2) {
+    transition-delay: 0.2s;
+}
+
+.faq-item:nth-child(3) {
+    transition-delay: 0.3s;
+}
+
+.faq-item:nth-child(4) {
+    transition-delay: 0.4s;
+}
+
+.faq-item:nth-child(5) {
+    transition-delay: 0.5s;
+}
+
+.faq-item__question {
+    width: 100%;
+    padding: var(--spacing-lg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    color: var(--color-primary);
+    text-align: left;
+}
+
+.faq-item__answer {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.3s ease-out;
+    background: var(--color-gray-light);
+}
+
+.faq-item.open {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+.faq-item.open .faq-item__answer {
+    grid-template-rows: 1fr;
+    max-height: none;
+}
+
+.faq-item__answer-content {
+    overflow: hidden;
+    padding: 0 var(--spacing-lg);
+    opacity: 0;
+    transition: opacity 0.3s ease-out, padding 0.3s ease;
+    font-size: var(--fs-sm);
+    color: var(--color-gray-dark);
+}
+
+.faq-item.open .faq-item__answer-content {
+    padding: var(--spacing-lg);
+    opacity: 1;
+}
+
+@media (max-width: 992px) {
+    .pricing__grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-2xl);
+    }
+
+    .pricing-card.featured {
+        transform: scale(1);
+    }
+
+    .cases__stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .cases__stats {
+        grid-template-columns: 1fr;
+    }
+}
